@@ -62,4 +62,7 @@ $\mathbb{Z}, \, \mathbb{Q} , \, \mathbb{R}$
 
 ## Geometry
 * Triangles - [Worksheet with Solutions (PDF)](Geometry/triangles.pdf)
+* Quadrilaterals - [Worksheet with Solutions (PDF)](Geometry/quadrilaterals.pdf)
 * Polygons - [Worksheet with Solutions (PDF)](Geometry/polygons.pdf)
+* Circles - [Worksheet with Solutions (PDF)](Geometry/circles.pdf)
+* 3D Shapes - [Worksheet with Solutions (PDF)](Geometry/3d_shapes.pdf)
