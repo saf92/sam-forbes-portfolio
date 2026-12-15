@@ -6,3 +6,5 @@
 ## Worksheets
 
 * [Mathematics Fundamentals](Fundamentals.qmd)
+
+**In preparation.** These worksheets cover what I consider to be fundamental mathematics, including topics omitted from certain syllabuses such as GCSE. They also do not include certain topics which in general have a heavy use of diagrams. Each set moves from straightforward questions to harder extension problems and is designed to serve both secondary/high-school students and university students needing a refresher. In general, the worksheets build on one another and exclude advanced university subjects such as calculus, real analysis, and abstract algebra. I use LaTeX and Gemini to assist with drafting and formatting, and I will update this section once all worksheets are completed and checked.

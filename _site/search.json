@@ -4,14 +4,14 @@
     "href": "Fundamentals.html",
     "title": "Sam Forbes",
     "section": "",
-    "text": "\\(\\mathbb{N}\\) are the natural numbers: 1, 2, 3, …\n\\(\\mathbb{Z}\\) are the integers: … ,-3, -2, -1, 0, 1, 2, 3, …\n\\(\\mathbb{Q}\\) are the rational numbers: commonly thought of as fractions or decimals with finite or repeating digits after the decimal point\n\\(\\mathbb{R}\\) are the real numbers: includes decimals with non-repeating digits after the decimal point such as \\(\\sqrt{2}\\) and \\(\\pi\\)\nWe have the set inclusion \\[ \\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}\\] i.e. each new set of numbers has the previous one sitting in it\n\\(x \\in \\mathbb{N}\\) means \\(x\\) is a natural number, similarly with \\(\\mathbb{Z}, \\, \\mathbb{Q} , \\, \\mathbb{R}\\)"
+    "text": "\\(\\mathbb{N}\\) are the natural numbers: 1, 2, 3, …\n\\(\\mathbb{Z}\\) are the integers: … ,-3, -2, -1, 0, 1, 2, 3, …\n\\(\\mathbb{Q}\\) are the rational numbers: commonly thought of as fractions or decimals with finite or repeating digits after the decimal point\n\\(\\mathbb{R}\\) are the real numbers: includes decimals with non-terminating and non-repeating digits after the decimal point such as \\(\\sqrt{2}\\) and \\(\\pi\\)\nWe have the set inclusion \\[ \\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}\\] i.e. each new set of numbers has the previous one sitting in it\n\\(x \\in \\mathbb{N}\\) means \\(x\\) is a natural number, similarly with \\(\\mathbb{Z}, \\, \\mathbb{Q} , \\, \\mathbb{R}\\)"
   },
   {
     "objectID": "Fundamentals.html#notes",
     "href": "Fundamentals.html#notes",
     "title": "Sam Forbes",
     "section": "",
-    "text": "\\(\\mathbb{N}\\) are the natural numbers: 1, 2, 3, …\n\\(\\mathbb{Z}\\) are the integers: … ,-3, -2, -1, 0, 1, 2, 3, …\n\\(\\mathbb{Q}\\) are the rational numbers: commonly thought of as fractions or decimals with finite or repeating digits after the decimal point\n\\(\\mathbb{R}\\) are the real numbers: includes decimals with non-repeating digits after the decimal point such as \\(\\sqrt{2}\\) and \\(\\pi\\)\nWe have the set inclusion \\[ \\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}\\] i.e. each new set of numbers has the previous one sitting in it\n\\(x \\in \\mathbb{N}\\) means \\(x\\) is a natural number, similarly with \\(\\mathbb{Z}, \\, \\mathbb{Q} , \\, \\mathbb{R}\\)"
+    "text": "\\(\\mathbb{N}\\) are the natural numbers: 1, 2, 3, …\n\\(\\mathbb{Z}\\) are the integers: … ,-3, -2, -1, 0, 1, 2, 3, …\n\\(\\mathbb{Q}\\) are the rational numbers: commonly thought of as fractions or decimals with finite or repeating digits after the decimal point\n\\(\\mathbb{R}\\) are the real numbers: includes decimals with non-terminating and non-repeating digits after the decimal point such as \\(\\sqrt{2}\\) and \\(\\pi\\)\nWe have the set inclusion \\[ \\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}\\] i.e. each new set of numbers has the previous one sitting in it\n\\(x \\in \\mathbb{N}\\) means \\(x\\) is a natural number, similarly with \\(\\mathbb{Z}, \\, \\mathbb{Q} , \\, \\mathbb{R}\\)"
   },
   {
     "objectID": "Fundamentals.html#arithmetic-in-mathbbn",
@@ -60,14 +60,21 @@
     "href": "Fundamentals.html#algebra",
     "title": "Sam Forbes",
     "section": "Algebra",
-    "text": "Algebra\n\nLinear equations - Worksheet with Solutions (PDF)\nLinear inequalities - Worksheet with Solutions (PDF)\nQuadratic equations - Worksheet with Solutions (PDF)\nQuadratic inequalities - Worksheet with Solutions (PDF)\nAbsolute value in linear and quadratic equations - Worksheet with Solutions (PDF)\nAbsolute value in linear and quadratic inequalities - Worksheet with Solutions (PDF)\nChanging the subject of an equation - Worksheet with Solutions (PDF)"
+    "text": "Algebra\n\nLinear equations - Worksheet with Solutions (PDF)\nLinear inequalities - Worksheet with Solutions (PDF)\nExpanding brackets and factorising - Worksheet with Solutions (PDF)\nQuadratic equations - Worksheet with Solutions (PDF)\nQuadratic inequalities - Worksheet with Solutions (PDF)\nAbsolute value in linear and quadratic equations - Worksheet with Solutions (PDF)\nAbsolute value in linear and quadratic inequalities - Worksheet with Solutions (PDF)\nChanging the subject of an equation - Worksheet with Solutions (PDF)"
   },
   {
     "objectID": "Fundamentals.html#geometry",
     "href": "Fundamentals.html#geometry",
     "title": "Sam Forbes",
     "section": "Geometry",
-    "text": "Geometry\n\nTriangles - Worksheet with Solutions (PDF)\nQuadrilaterals - Worksheet with Solutions (PDF)\nPolygons - Worksheet with Solutions (PDF)\nCircles - Worksheet with Solutions (PDF)\n3D Shapes - Worksheet with Solutions (PDF)"
+    "text": "Geometry\n\nAngles - Worksheet with Solutions (PDF)\nTriangles - Worksheet with Solutions (PDF)\nQuadrilaterals - Worksheet with Solutions (PDF)\nPolygons - Worksheet with Solutions (PDF)\nCircles - Worksheet with Solutions (PDF)\nCircle theorems - Worksheet with Solutions (PDF)\n3D Shapes - Worksheet with Solutions (PDF)\nAnalytic geometry - Worksheet with Solutions (PDF)\nCongruence, similarity and transformations - Worksheet with Solutions (PDF)"
+  },
+  {
+    "objectID": "Fundamentals.html#functions-and-graphs",
+    "href": "Fundamentals.html#functions-and-graphs",
+    "title": "Sam Forbes",
+    "section": "Functions and Graphs",
+    "text": "Functions and Graphs\n\nExponentials and logarithms - Worksheet with Solutions (PDF)\nTrigonometric functions - Worksheet with Solutions (PDF)\nInverse functions - Worksheet with Solutions (PDF)"
   },
   {
     "objectID": "Interactive/addition.html",
@@ -256,7 +263,7 @@
     "href": "Worksheets.html#worksheets",
     "title": "Sam Forbes",
     "section": "Worksheets",
-    "text": "Worksheets\n\nMathematics Fundamentals"
+    "text": "Worksheets\n\nMathematics Fundamentals\n\nIn preparation. These worksheets cover what I consider to be fundamental mathematics, including topics omitted from certain syllabuses such as GCSE. They also do not include certain topics which in general have a heavy use of diagrams. Each set moves from straightforward questions to harder extension problems and is designed to serve both secondary/high-school students and university students needing a refresher. In general, the worksheets build on one another and exclude advanced university subjects such as calculus, real analysis, and abstract algebra. I use LaTeX and Gemini to assist with drafting and formatting, and I will update this section once all worksheets are completed and checked."
   },
   {
     "objectID": "research.html",

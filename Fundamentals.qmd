@@ -3,7 +3,7 @@
 - $\mathbb{N}$ are the **natural numbers**: 1, 2, 3, ...
 - $\mathbb{Z}$ are the **integers**: ... ,-3, -2, -1, 0, 1, 2, 3, ...
 - $\mathbb{Q}$ are the **rational numbers**: commonly thought of as fractions or decimals with finite or repeating digits after the decimal point 
-- $\mathbb{R}$ are the **real numbers**: includes decimals with non-repeating digits after the decimal point such as $\sqrt{2}$ and $\pi$
+- $\mathbb{R}$ are the **real numbers**: includes decimals with non-terminating and non-repeating digits after the decimal point such as $\sqrt{2}$ and $\pi$
 - We have the set inclusion
 $$ \mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$$
 i.e. each new set of numbers has the previous one sitting in it
@@ -54,6 +54,7 @@ $\mathbb{Z}, \, \mathbb{Q} , \, \mathbb{R}$
 ## Algebra
 * Linear equations - [Worksheet with Solutions (PDF)](Algebra/linear_equations.pdf)
 * Linear inequalities - [Worksheet with Solutions (PDF)](Algebra/linear_inequalities.pdf)
+* Expanding brackets and factorising - [Worksheet with Solutions (PDF)](Algebra/expanding_brackets_factorising.pdf)
 * Quadratic equations - [Worksheet with Solutions (PDF)](Algebra/quadratic_equations.pdf)
 * Quadratic inequalities - [Worksheet with Solutions (PDF)](Algebra/quadratic_inequalities.pdf)
 * Absolute value in linear and quadratic equations  - [Worksheet with Solutions (PDF)](Algebra/absolute_value.pdf)
@@ -61,8 +62,17 @@ $\mathbb{Z}, \, \mathbb{Q} , \, \mathbb{R}$
 * Changing the subject of an equation  - [Worksheet with Solutions (PDF)](Algebra/changing_subject_equation.pdf)
 
 ## Geometry
+* Angles - [Worksheet with Solutions (PDF)](Geometry/angles.pdf)
 * Triangles - [Worksheet with Solutions (PDF)](Geometry/triangles.pdf)
 * Quadrilaterals - [Worksheet with Solutions (PDF)](Geometry/quadrilaterals.pdf)
 * Polygons - [Worksheet with Solutions (PDF)](Geometry/polygons.pdf)
 * Circles - [Worksheet with Solutions (PDF)](Geometry/circles.pdf)
+* Circle theorems - [Worksheet with Solutions (PDF)](Geometry/circle_theorems.pdf)
 * 3D Shapes - [Worksheet with Solutions (PDF)](Geometry/3d_shapes.pdf)
+* Analytic geometry - [Worksheet with Solutions (PDF)](Geometry/analytic_geometry.pdf)
+* Congruence, similarity and transformations - [Worksheet with Solutions (PDF)](Geometry/congruence_similarity_transformation.pdf)
+
+## Functions and Graphs
+* Exponentials and logarithms - [Worksheet with Solutions (PDF)](Functions_graphs/exponentials_logarithms.pdf)
+* Trigonometric functions - [Worksheet with Solutions (PDF)](Functions_graphs/trigonometric_functions.pdf)
+* Inverse functions - [Worksheet with Solutions (PDF)](Functions_graphs/inverse_functions.pdf)
