@@ -72,7 +72,10 @@ $\mathbb{Z}, \, \mathbb{Q} , \, \mathbb{R}$
 * Analytic geometry - [Worksheet with Solutions (PDF)](Geometry/analytic_geometry.pdf)
 * Congruence, similarity and transformations - [Worksheet with Solutions (PDF)](Geometry/congruence_similarity_transformation.pdf)
 
-## Functions and Graphs
+## Functions 
+* Linear functions - [Worksheet with Solutions (PDF)](Functions_graphs/linear_functions.pdf)
 * Exponentials and logarithms - [Worksheet with Solutions (PDF)](Functions_graphs/exponentials_logarithms.pdf)
 * Trigonometric functions - [Worksheet with Solutions (PDF)](Functions_graphs/trigonometric_functions.pdf)
 * Inverse functions - [Worksheet with Solutions (PDF)](Functions_graphs/inverse_functions.pdf)
+* Inverse functions: exponentials, logarithms and trigonometry - [Worksheet with Solutions (PDF)](Functions_graphs/inverse_functions_exponentials_logarithms_and_trigonometry.pdf)
+* Natural exponentials and natural logarithms - [Worksheet with Solutions (PDF)](Functions_graphs/natural_exponential_logarithm.pdf)
