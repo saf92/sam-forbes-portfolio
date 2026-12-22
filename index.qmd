@@ -5,22 +5,11 @@ about:
 
 <div style="text-align: left !important;" markdown="1">
 
-## What is this Website For?
-
-To share my ongoing mathematics and statistics work, as well as offer academic and professional services.
 
 ## Background
 
-* Freelance consulting across finance, AI and mathematics education.
-* Independent [research across several domains](research.qmd){style="color: #0066cc;"}
-* Tutoring experience from secondary school to university level
 * PhD Mathematics of Systems, University of Warwick, 2023
-
-## Mathematics & Statistics Services
-
-* Consulting
-* Resource Generation
-* Tutoring
+* Independent [research across several domains](research.qmd){style="color: #0066cc;"}
 
 ## Research Interests
 
@@ -33,7 +22,7 @@ To share my ongoing mathematics and statistics work, as well as offer academic a
 
 ## Resources
 
-[Practice worksheets and worked solutions](Worksheets.qmd){style="color: #0066cc;"} for anyone learning or teaching mathematics. Requests are welcome. 
+[Practice worksheets and worked solutions](Worksheets.qmd){style="color: #0066cc;"} for learning or teaching mathematics. Requests are welcome. 
 
 ## AI Disclosure
 
