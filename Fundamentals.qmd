@@ -55,11 +55,14 @@ $\mathbb{Z}, \, \mathbb{Q} , \, \mathbb{R}$
 * Linear equations - [Worksheet with Solutions (PDF)](Algebra/linear_equations.pdf)
 * Linear inequalities - [Worksheet with Solutions (PDF)](Algebra/linear_inequalities.pdf)
 * Expanding brackets and factorising - [Worksheet with Solutions (PDF)](Algebra/expanding_brackets_factorising.pdf)
+* Completing the square - [Worksheet with Solutions (PDF)](Algebra/completing_the_square.pdf)
 * Quadratic equations - [Worksheet with Solutions (PDF)](Algebra/quadratic_equations.pdf)
 * Quadratic inequalities - [Worksheet with Solutions (PDF)](Algebra/quadratic_inequalities.pdf)
 * Absolute value in linear and quadratic equations  - [Worksheet with Solutions (PDF)](Algebra/absolute_value.pdf)
 * Absolute value in linear and quadratic inequalities  - [Worksheet with Solutions (PDF)](Algebra/absolute_value_inequalities.pdf)
 * Changing the subject of an equation  - [Worksheet with Solutions (PDF)](Algebra/changing_subject_equation.pdf)
+* Simultaneous equations  - [Worksheet with Solutions (PDF)](Algebra/simultaneous_equations.pdf)
+* Algebraic fractions - [Worksheet with Solutions (PDF)](Algebra/algebraic_fractions.pdf)
 
 ## Geometry
 * Angles - [Worksheet with Solutions (PDF)](Geometry/angles.pdf)
