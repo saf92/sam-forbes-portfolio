@@ -46,7 +46,7 @@
     "href": "Fundamentals.html#arithmetic-in-mathbbr",
     "title": "Sam Forbes",
     "section": "Arithmetic in \\(\\mathbb{R}\\)",
-    "text": "Arithmetic in \\(\\mathbb{R}\\)\n\nSurds - Worksheet with Solutions (PDF)\n\\(n\\)th-Roots - Worksheet with Solutions (PDF)"
+    "text": "Arithmetic in \\(\\mathbb{R}\\)\n\nSurds - Worksheet with Solutions (PDF)\n\\(n\\)th-Roots - Worksheet with Solutions (PDF)\nIndices - Worksheet with Solutions (PDF)"
   },
   {
     "objectID": "Fundamentals.html#approximations-and-large-numbers",
@@ -74,7 +74,7 @@
     "href": "Fundamentals.html#functions",
     "title": "Sam Forbes",
     "section": "Functions",
-    "text": "Functions\n\nLinear functions - Worksheet with Solutions (PDF)\nExponentials and logarithms - Worksheet with Solutions (PDF)\nTrigonometric functions - Worksheet with Solutions (PDF)\nInverse functions - Worksheet with Solutions (PDF)\nInverse functions: exponentials, logarithms and trigonometry - Worksheet with Solutions (PDF)\nNatural exponentials and natural logarithms - Worksheet with Solutions (PDF)"
+    "text": "Functions\n\nLinear functions - Worksheet with Solutions (PDF)\nExponentials and logarithms - Worksheet with Solutions (PDF)\nTrigonometric functions - Worksheet with Solutions (PDF)\nInverse functions - Worksheet with Solutions (PDF)\nInverse functions: exponentials, logarithms and trigonometry - Worksheet with Solutions (PDF)\nNatural exponentials and natural logarithms - Worksheet with Solutions (PDF)\nComposition of functions - Worksheet with Solutions (PDF)"
   },
   {
     "objectID": "Interactive/addition.html",
@@ -249,21 +249,21 @@
     "href": "Worksheets.html",
     "title": "Sam Forbes",
     "section": "",
-    "text": "The worksheets contain worked solutions, are expanding in number and do not follow a set curriculum\nRequests for bespoke worksheets welcome"
+    "text": "The worksheets contain worked solutions\nRequests for bespoke worksheets welcome"
   },
   {
     "objectID": "Worksheets.html#about",
     "href": "Worksheets.html#about",
     "title": "Sam Forbes",
     "section": "",
-    "text": "The worksheets contain worked solutions, are expanding in number and do not follow a set curriculum\nRequests for bespoke worksheets welcome"
+    "text": "The worksheets contain worked solutions\nRequests for bespoke worksheets welcome"
   },
   {
     "objectID": "Worksheets.html#worksheets",
     "href": "Worksheets.html#worksheets",
     "title": "Sam Forbes",
     "section": "Worksheets",
-    "text": "Worksheets\n\nPure Mathematics Fundamentals\n\nThese worksheets cover what I consider to be fundamental pure mathematics (with a few ‘applied’ questions), including topics omitted from certain syllabuses such as GCSE, while leaving out others. Each set progresses from straightforward questions to harder extension problems and is designed for both secondary/high-school students and university students needing a refresher. In general, the worksheets build on one another and exclude more advanced topics such as calculus, real analysis, and abstract algebra. I use LaTeX and Gemini to assist with drafting and formatting, and I will update this section once all worksheets are completed and checked."
+    "text": "Worksheets\n\nPure Mathematics Fundamentals\n\nThese worksheets cover fundamental pure mathematics (with a few ‘applied’ questions). They are not exhaustive. They exclude more advanced topics such as calculus, real analysis, and abstract algebra. I use LaTeX and Gemini to assist with drafting and formatting."
   },
   {
     "objectID": "research.html",
