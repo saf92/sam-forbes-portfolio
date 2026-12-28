@@ -78,9 +78,11 @@ $\mathbb{Z}, \, \mathbb{Q} , \, \mathbb{R}$
 
 ## Functions 
 * Linear functions - [Worksheet with Solutions (PDF)](Functions_graphs/linear_functions.pdf)
+* Quadratic and polynomial functions - [Worksheet with Solutions (PDF)](Functions_graphs/quadratics_polynomials.pdf)
 * Exponentials and logarithms - [Worksheet with Solutions (PDF)](Functions_graphs/exponentials_logarithms.pdf)
 * Trigonometric functions - [Worksheet with Solutions (PDF)](Functions_graphs/trigonometric_functions.pdf)
 * Inverse functions - [Worksheet with Solutions (PDF)](Functions_graphs/inverse_functions.pdf)
 * Inverse functions: exponentials, logarithms and trigonometry - [Worksheet with Solutions (PDF)](Functions_graphs/inverse_functions_exponentials_logarithms_and_trigonometry.pdf)
 * Natural exponentials and natural logarithms - [Worksheet with Solutions (PDF)](Functions_graphs/natural_exponential_logarithm.pdf)
 * Composition of functions - [Worksheet with Solutions (PDF)](Functions_graphs/function_composition.pdf)
+* Graphs of functions - [Worksheet with Solutions (PDF)](Functions_graphs/graphs_of_functions.pdf)
